@@ -1,0 +1,21 @@
+
+cff-version: 1.2.0
+message: "If you use this code, please cite the repository."
+type: software
+title: "Nepal MODIS Land Surface Temperature Analysis (2024)"
+authors:
+  - family-names: Bhattarai
+    given-names: Charan
+year: 2026
+abstract: >
+  Google Earth Engine workflow for analyzing daily
+  MODIS daytime land surface temperature and annual
+  mean LST across Nepal during 2024.
+keywords:
+  - Nepal
+  - MODIS
+  - Land Surface Temperature
+  - Remote Sensing
+  - Google Earth Engine
+  - Climate Analysis
+license: MIT
